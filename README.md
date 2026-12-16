@@ -270,6 +270,7 @@ My LeetCode solutions and progress.
 | [0836-rectangle-overlap](https://github.com/igautam21/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/igautam21/leetcode-solutions/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/igautam21/leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
+| [1922-count-good-numbers](https://github.com/igautam21/leetcode-solutions/tree/master/1922-count-good-numbers) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/igautam21/leetcode-solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/igautam21/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/igautam21/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
@@ -288,6 +289,7 @@ My LeetCode solutions and progress.
 | [0025-reverse-nodes-in-k-group](https://github.com/igautam21/leetcode-solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/igautam21/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/igautam21/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [1922-count-good-numbers](https://github.com/igautam21/leetcode-solutions/tree/master/1922-count-good-numbers) |
 ## Number Theory
 |  |
 | ------- |
