@@ -7,6 +7,7 @@ My LeetCode solutions and progress.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/igautam21/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/igautam21/leetcode-solutions/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/igautam21/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/igautam21/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/igautam21/leetcode-solutions/tree/master/0042-trapping-rain-water) |
@@ -181,6 +182,7 @@ My LeetCode solutions and progress.
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/igautam21/leetcode-solutions/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/igautam21/leetcode-solutions/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/igautam21/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/igautam21/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -220,6 +222,7 @@ My LeetCode solutions and progress.
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/igautam21/leetcode-solutions/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/igautam21/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/igautam21/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/igautam21/leetcode-solutions/tree/master/0141-linked-list-cycle) |
