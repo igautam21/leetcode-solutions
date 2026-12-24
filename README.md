@@ -277,6 +277,7 @@ My LeetCode solutions and progress.
 | [0066-plus-one](https://github.com/igautam21/leetcode-solutions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/igautam21/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/igautam21/leetcode-solutions/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/igautam21/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/igautam21/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/igautam21/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/igautam21/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -586,4 +587,8 @@ My LeetCode solutions and progress.
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/igautam21/leetcode-solutions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/igautam21/leetcode-solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/igautam21/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
