@@ -346,6 +346,7 @@ My LeetCode solutions and progress.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/igautam21/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0162-find-peak-element](https://github.com/igautam21/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/igautam21/leetcode-solutions/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/igautam21/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/igautam21/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/igautam21/leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/igautam21/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
@@ -608,4 +609,8 @@ My LeetCode solutions and progress.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/igautam21/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/igautam21/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
